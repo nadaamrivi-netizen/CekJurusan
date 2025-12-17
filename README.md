@@ -1,0 +1,2 @@
+# CekJurusan
+TUGAS UAS 
